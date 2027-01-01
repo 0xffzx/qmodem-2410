@@ -8,9 +8,9 @@ PKG_LICENSE:=GPL-2.0
 include $(INCLUDE_DIR)/package.mk
 
 define Package/luci-i18n-qmodem-t77w968-addon-ru
-  SECTION:=luci
-  CATEGORY:=LuCI
-  SUBMENU:=3. Applications
+  SECTION:=net
+  CATEGORY:=Network
+  SUBMENU:=WWAN
   TITLE:=Russian translation for qmodem-t77w968-addon
   DEPENDS:=+qmodem-t77w968-addon
   PKGARCH:=all
