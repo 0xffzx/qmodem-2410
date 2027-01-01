@@ -1,0 +1,8 @@
+{
+  "admin/status/cellular": {
+    "title": "Сотовая сеть",
+    "order": 35,
+    "action": { "type": "view", "path": "status/cellular" },
+    "depends": { "acl": [ "luci-app-qmodem-next" ] }
+  }
+}
