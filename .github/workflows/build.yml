@@ -14,18 +14,19 @@ jobs:
       - name: Install build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential clang flex bison g++ gawk gcc-multilib g++-multilib gettext git libncurses-dev libssl-dev python3-distutils rsync unzip zlib1g-dev file wget zstd jq
+          sudo apt-get install -y build-essential clang flex bison g++ gawk gcc-multilib g++-multilib gettext git libncurses-dev libssl-dev python3-distutils rsync unzip zlib1g-dev file wget zstd jq curl
       - name: Download OpenWrt SDK 24.10.6
         run: |
-          SDK_HOST=$(printf "downloads.%s.org" "openwrt")
-          wget -q "https://${SDK_HOST}/releases/24.10.6/targets/mediatek/filogic/openwrt-sdk-24.10.6-mediatek-filogic_gcc-13.3.0_musl.Linux-x86_64.tar.zst" -O sdk.tar.zst
+          BASE_URL="https://downloads.openwrt.org/releases/24.10.6/targets/mediatek/filogic"
+          SDK_FILE=$(curl -fsSL "$BASE_URL/" | grep -oE 'openwrt-sdk-24\.10\.6-mediatek-filogic_[^"]+\.tar\.zst' | head -n1)
+          echo "Downloading: $BASE_URL/$SDK_FILE"
+          curl -fL --retry 5 --retry-delay 5 "$BASE_URL/$SDK_FILE" -o sdk.tar.zst
           tar --zstd -xf sdk.tar.zst
           mv openwrt-sdk-* sdk
       - name: Add feeds
         run: |
           cd sdk
-          GH_HOST=$(printf "%s.com" "github")
-          echo "src-git qmodem https://${GH_HOST}/FUjr/QModem.git;main" >> feeds.conf.default
+          echo "src-git qmodem https://github.com/FUjr/QModem.git;main" >> feeds.conf.default
           echo "src-link custom $GITHUB_WORKSPACE/packages" >> feeds.conf.default
           ./scripts/feeds update -a
           ./scripts/feeds install -a -p qmodem
@@ -34,16 +35,17 @@ jobs:
         run: |
           cd sdk
           sed -i 's/+kmod-qmi_wwan_q//g; s/+kmod-qmi_wwan_f//g; s/+kmod-qmi_wwan_s//g' feeds/qmodem/application/qmodem/Makefile
-          jq '.modem_support.usb.ln960a16 = (.modem_support.usb.t77w968 + {"manufacturer_id": "1bc7", "manufacturer": "foxconn"}) | .modem_support.device.telit.qualcomm.product_id = ((.modem_support.device.telit.qualcomm.product_id + ["1910"]) | unique)' \
-            $(find feeds/qmodem -name modem_support.json | head -n1) > /tmp/ms.json && mv /tmp/ms.json $(find feeds/qmodem -name modem_support.json | head -n1)
+          MS_FILE=$(find feeds/qmodem -name modem_support.json | head -n1)
+          jq '.modem_support.usb.ln960a16 = (.modem_support.usb.t77w968 + {"manufacturer_id": "1bc7", "manufacturer": "foxconn"}) | .modem_support.device.telit.qualcomm.product_id = ((.modem_support.device.telit.qualcomm.product_id + ["1910"]) | unique)' "$MS_FILE" > /tmp/ms.json && mv /tmp/ms.json "$MS_FILE"
       - name: Compile IPKs
         run: |
           cd sdk
-          echo "CONFIG_ALL=n" > .config && make defconfig
-          make package/qmodem/compile -j\$(nproc) V=s
-          make package/luci-app-qmodem-next/compile -j\$(nproc) V=s
-          make package/qmodem-t77w968-addon/compile -j\$(nproc) V=s
-          make package/luci-i18n-qmodem-t77w968-addon-ru/compile -j\$(nproc) V=s
+          echo "CONFIG_ALL=n" > .config
+          make defconfig
+          make package/qmodem/compile -j$(nproc) V=s
+          make package/luci-app-qmodem-next/compile -j$(nproc) V=s
+          make package/qmodem-t77w968-addon/compile -j$(nproc) V=s
+          make package/luci-i18n-qmodem-t77w968-addon-ru/compile -j$(nproc) V=s
       - name: Collect & Upload IPKs
         uses: actions/upload-artifact@v4
         with:
