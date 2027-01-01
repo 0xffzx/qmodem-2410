@@ -50,7 +50,7 @@ return view.extend({
             svg += '<polyline fill="none" stroke="#2ecc71" stroke-width="2.2" points="' + ptsSinr.join(' ') + '"/>';
         }
         var last = this.hist[this.hist.length - 1];
-        var legend = last ? ('RSRP: ' + last.rsrp + ' dBm (синий)   |   SINR: ' + last.sinr + ' dB (зелёный)') : 'Сбор данных...';
+        var legend = last ? ('RSRP: ' + last.rsrp + ' dBm (blue)   |   SINR: ' + last.sinr + ' dB (green)') : _('Collecting data...');
         svg += '<text x="' + (pad + 4) + '" y="14" fill="currentColor" font-size="11" font-weight="bold">' + legend + '</text>';
         svg += '</svg>';
         var div = E('div', {});
@@ -62,7 +62,7 @@ return view.extend({
         var groups = {}, order = [], rsrpVal = null, sinrVal = null;
         items.forEach(function(it) {
             if (!it || it.value === undefined || it.value === null || it.value === '') return;
-            var cls = it.class || it.class_origin || 'Общая информация';
+            var cls = it.class || it.class_origin || _('General Info');
             if (!groups[cls]) { groups[cls] = []; order.push(cls); }
             groups[cls].push(it);
             var k = String(it.key || '').toLowerCase();
@@ -80,14 +80,14 @@ return view.extend({
         var ip = (net && net['ipv4-address'] && net['ipv4-address'][0]) ? (net['ipv4-address'][0].address + '/' + net['ipv4-address'][0].mask) : '—';
         var up = (net && net.uptime) ? (Math.floor(net.uptime/3600)+'ч '+Math.floor((net.uptime%3600)/60)+'м '+(net.uptime%60)+'с') : '—';
         var wrap = E('div', {});
-        wrap.appendChild(E('h3', {}, 'График сигнала в реальном времени (5 мин)'));
+        wrap.appendChild(E('h3', {}, _('Signal History (5 min)')));
         wrap.appendChild(this.renderChart());
         var netTbl = E('table', { 'class': 'table' }, [
-            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, 'Модем'), E('td', { 'class': 'td left' }, (dev && (dev.alias || dev.name)) || 'Автоопределение') ]),
-            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, 'IPv4-адрес'), E('td', { 'class': 'td left' }, ip) ]),
-            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, 'Время сессии'), E('td', { 'class': 'td left' }, up) ])
+            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('Modem')), E('td', { 'class': 'td left' }, (dev && (dev.alias || dev.name)) || 'Автоопределение') ]),
+            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('IPv4 Address')), E('td', { 'class': 'td left' }, ip) ]),
+            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('Uptime')), E('td', { 'class': 'td left' }, up) ])
         ]);
-        wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, 'Сетевой интерфейс'));
+        wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, _('Network Interface')));
         wrap.appendChild(netTbl);
         var self = this;
         order.forEach(function(cls) {
@@ -110,7 +110,7 @@ return view.extend({
         var self = this, list = data[0] || [];
         this.curSec = data[3];
         var box = E('div', { 'id': 'cell-live' }, this.build(data[1], data[2], list.find(function(x){ return x['.name'] === self.curSec; })));
-        var header = [ E('h2', {}, 'Сотовая сеть'), E('div', { 'class': 'cbi-map-descr' }, 'Динамический мониторинг активного сотового модема (обновление каждые 5 сек).') ];
+        var header = [ E('h2', {}, _('Cellular')), E('div', { 'class': 'cbi-map-descr' }, 'Динамический мониторинг активного сотового модема (обновление каждые 5 сек).') ];
         if (list.length > 1) {
             var sel = E('select', { 'class': 'cbi-input-select', 'style': 'margin-bottom:12px' }, list.map(function(d) {
                 return E('option', { 'value': d['.name'] }, d.alias || d.name || d['.name']);

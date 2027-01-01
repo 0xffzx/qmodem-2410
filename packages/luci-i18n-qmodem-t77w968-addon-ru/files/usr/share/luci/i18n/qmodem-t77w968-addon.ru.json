@@ -1,0 +1,12 @@
+{
+  "Cellular": "Сотовая сеть",
+  "Signal History (5 min)": "График сигнала (5 мин)",
+  "Network Interface": "Сетевой интерфейс",
+  "Modem": "Модем",
+  "IPv4 Address": "IPv4-адрес",
+  "Uptime": "Время сессии",
+  "Carrier Aggregation": "Агрегация несущих (CA)",
+  "Primary Cell (PCC)": "Основная сота (PCC)",
+  "Network & MIMO": "Сеть и модуляция",
+  "Collecting data...": "Сбор данных..."
+}
