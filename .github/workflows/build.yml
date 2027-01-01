@@ -35,7 +35,7 @@ jobs:
           cd sdk
           sed -i 's/+kmod-qmi_wwan_q//g; s/+kmod-qmi_wwan_f//g; s/+kmod-qmi_wwan_s//g' feeds/qmodem/application/qmodem/Makefile
           jq '.modem_support.usb.ln960a16 = (.modem_support.usb.t77w968 + {"manufacturer_id": "1bc7", "manufacturer": "foxconn"}) | .modem_support.device.telit.qualcomm.product_id = ((.modem_support.device.telit.qualcomm.product_id + ["1910"]) | unique)' \
-            feeds/qmodem/application/qmodem/root/usr/share/qmodem/modem_support.json > /tmp/ms.json && mv /tmp/ms.json feeds/qmodem/application/qmodem/root/usr/share/qmodem/modem_support.json
+            $(find feeds/qmodem -name modem_support.json | head -n1) > /tmp/ms.json && mv /tmp/ms.json $(find feeds/qmodem -name modem_support.json | head -n1)
       - name: Compile IPKs
         run: |
           cd sdk
