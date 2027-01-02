@@ -70,6 +70,19 @@ return view.extend({
             if (k.indexOf('rsrp') !== -1 && !isNaN(num)) rsrpVal = num;
             if (k.indexOf('sinr') !== -1 && !isNaN(num)) sinrVal = num;
         });
+        var rank = function(name) {
+            var s = String(name).toLowerCase();
+            if (s.indexOf('general') !== -1 || s.indexOf('общая') !== -1) return 10;
+            if (s.indexOf('carrier aggregation') !== -1 || s.indexOf('агрегация') !== -1) return 20;
+            if (s.indexOf('primary') !== -1 || s.indexOf('pcc') !== -1 || s.indexOf('основная') !== -1) return 30;
+            if (s.indexOf('secondary') !== -1 || s.indexOf('scell') !== -1 || s.indexOf('доп.') !== -1) return 40;
+            if (s.indexOf('network') !== -1 || s.indexOf('mimo') !== -1 || s.indexOf('сеть') !== -1) return 50;
+            return 60;
+        };
+        order.sort(function(a, b) {
+            var ra = rank(a), rb = rank(b);
+            return ra !== rb ? (ra - rb) : a.localeCompare(b);
+        });
         if (rsrpVal !== null || sinrVal !== null) {
             this.hist.push({ rsrp: rsrpVal !== null ? rsrpVal : -100, sinr: sinrVal !== null ? sinrVal : 0 });
             if (this.hist.length > 60) this.hist.shift();
@@ -78,12 +91,12 @@ return view.extend({
             return (x.interface === 'modem_4' || x.interface === 'modem' || (dev && x.interface === dev.network)) && x.up && x['ipv4-address'] && x['ipv4-address'][0];
         }) || (ifaces || []).find(function(x) { return x.proto === 'qmi' || x.proto === 'mbim'; });
         var ip = (net && net['ipv4-address'] && net['ipv4-address'][0]) ? (net['ipv4-address'][0].address + '/' + net['ipv4-address'][0].mask) : '—';
-        var up = (net && net.uptime) ? (Math.floor(net.uptime/3600)+'ч '+Math.floor((net.uptime%3600)/60)+'м '+(net.uptime%60)+'с') : '—';
+        var up = (net && net.uptime) ? (Math.floor(net.uptime/3600)+'h '+Math.floor((net.uptime%3600)/60)+'m '+(net.uptime%60)+'s') : '—';
         var wrap = E('div', {});
         wrap.appendChild(E('h3', {}, _('Signal History (5 min)')));
         wrap.appendChild(this.renderChart());
         var netTbl = E('table', { 'class': 'table' }, [
-            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('Modem')), E('td', { 'class': 'td left' }, (dev && (dev.alias || dev.name)) || 'Автоопределение') ]),
+            E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('Modem')), E('td', { 'class': 'td left' }, (dev && (dev.alias || dev.name)) || _('Auto-detect')) ]),
             E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('IPv4 Address')), E('td', { 'class': 'td left' }, ip) ]),
             E('tr', { 'class': 'tr' }, [ E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _('Uptime')), E('td', { 'class': 'td left' }, up) ])
         ]);
@@ -101,7 +114,7 @@ return view.extend({
                     E('td', { 'class': 'td left' }, cellContent)
                 ]));
             });
-            wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, cls));
+            wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, _(cls)));
             wrap.appendChild(t);
         });
         return wrap;
@@ -110,7 +123,7 @@ return view.extend({
         var self = this, list = data[0] || [];
         this.curSec = data[3];
         var box = E('div', { 'id': 'cell-live' }, this.build(data[1], data[2], list.find(function(x){ return x['.name'] === self.curSec; })));
-        var header = [ E('h2', {}, _('Cellular')), E('div', { 'class': 'cbi-map-descr' }, 'Динамический мониторинг активного сотового модема (обновление каждые 5 сек).') ];
+        var header = [ E('h2', {}, _('Cellular')), E('div', { 'class': 'cbi-map-descr' }, _('Dynamic monitoring of the active cellular modem (updates every 5 sec).')) ];
         if (list.length > 1) {
             var sel = E('select', { 'class': 'cbi-input-select', 'style': 'margin-bottom:12px' }, list.map(function(d) {
                 return E('option', { 'value': d['.name'] }, d.alias || d.name || d['.name']);

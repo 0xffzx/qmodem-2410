@@ -59,11 +59,13 @@ jobs:
           echo "CONFIG_PACKAGE_luci-app-qmodem-next=m" >> .config
           echo "CONFIG_PACKAGE_qmodem-t77w968-addon=m" >> .config
           echo "CONFIG_PACKAGE_luci-i18n-qmodem-t77w968-addon-ru=m" >> .config
+          echo "CONFIG_PACKAGE_luci-i18n-qmodem-next-ru=m" >> .config
           make defconfig
           make package/qmodem/compile -j$(nproc) V=s
           make package/luci-app-qmodem-next/compile -j$(nproc) V=s
           make package/qmodem-t77w968-addon/compile -j$(nproc) V=s
           make package/luci-i18n-qmodem-t77w968-addon-ru/compile -j$(nproc) V=s
+          make package/luci-i18n-qmodem-next-ru/compile -j$(nproc) V=s
       - name: Package Release Assets & Notes
         run: |
           mkdir -p release_assets

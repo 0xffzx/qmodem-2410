@@ -1,12 +1,19 @@
 {
   "Cellular": "Сотовая сеть",
-  "Signal History (5 min)": "График сигнала (5 мин)",
+  "Dynamic monitoring of the active cellular modem (updates every 5 sec).": "Динамический мониторинг активного сотового модема (обновление каждые 5 сек).",
+  "Signal History (5 min)": "График сигнала в реальном времени (5 мин)",
   "Network Interface": "Сетевой интерфейс",
   "Modem": "Модем",
+  "Auto-detect": "Автоопределение",
   "IPv4 Address": "IPv4-адрес",
   "Uptime": "Время сессии",
+  "General Info": "Общая информация",
   "Carrier Aggregation": "Агрегация несущих (CA)",
   "Primary Cell (PCC)": "Основная сота (PCC)",
+  "Secondary Cell 1": "Доп. несущая 1 (SCell1)",
+  "Secondary Cell 2": "Доп. несущая 2 (SCell2)",
+  "Secondary Cell 3": "Доп. несущая 3 (SCell3)",
+  "Secondary Cell 4": "Доп. несущая 4 (SCell4)",
   "Network & MIMO": "Сеть и модуляция",
   "Collecting data...": "Сбор данных..."
 }
