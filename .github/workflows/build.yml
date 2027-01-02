@@ -22,11 +22,18 @@ jobs:
       - name: Download OpenWrt SDK 24.10.6 from Release
         run: |
           HOST_GH="github.com"
-          SDK_URL="https://${HOST_GH}/0xffzx/qmodem-2410/releases/download/sdk-24.10.6/sdk.tar.zst"
-          curl -fL --retry 3 "$SDK_URL" -o sdk.tar.zst
+          BASE_R="https://${HOST_GH}/0xffzx/qmodem-2410/releases/download"
+          curl -fL --retry 3 "${BASE_R}/sdk-24.10.6/sdk.tar.zst" -o sdk.tar.zst
           zstd -t sdk.tar.zst
           tar --zstd -xf sdk.tar.zst
           mv openwrt-sdk-* sdk
+      - name: Cache SDK downloads (dl)
+        uses: actions/cache@v4
+        with:
+          path: sdk/dl
+          key: openwrt-sdk-24.10.6-dl-${{ github.run_id }}
+          restore-keys: |
+            openwrt-sdk-24.10.6-dl-
       - name: Add feeds
         run: |
           cd sdk
@@ -62,8 +69,9 @@ jobs:
           mkdir -p release_assets
           cp sdk/bin/packages/*/qmodem/*.ipk release_assets/
           cp sdk/bin/packages/*/custom/*.ipk release_assets/
-          (cd release_assets && zip -r ../qmodem-3.4.0-openwrt-24.10.6-aarch64_cortex-a53.zip ./*.ipk)
-          mv qmodem-3.4.0-openwrt-24.10.6-aarch64_cortex-a53.zip release_assets/
+          ZIP_NAME="qmodem-3.4.0-openwrt-24.10.6-aarch64_cortex-a53.zip"
+          (cd release_assets && zip -r "../${ZIP_NAME}" ./*.ipk)
+          mv "${ZIP_NAME}" release_assets/
           {
             echo "## QModem 3.4.0 + Status Cellular Addon (OpenWrt 24.10.6)"
             echo ""
