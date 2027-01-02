@@ -11,7 +11,7 @@ define Package/luci-i18n-qmodem-next-ru
   SECTION:=luci
   CATEGORY:=LuCI
   SUBMENU:=9. Translations
-  TITI^:=Russian translation for luci-app-qmodem-next
+  TITLE:=Russian translation for luci-app-qmodem-next
   DEPENDS:=+luci-app-qmodem-next
   PKGARCH:=all
 endef

@@ -11,7 +11,7 @@ define Package/luci-i18n-qmodem-t77w968-addon-ru
   SECTION:=luci
   CATEGORY:=LuCI
   SUBMENU:=9. Translations
-  TITLE==Russian translation for qmodem-t77w968-addon
+  TITLE:=Russian translation for qmodem-t77w968-addon
   DEPENDS:=+qmodem-t77w968-addon
   PKGARCH:=all
 endef
@@ -29,4 +29,4 @@ define Package/luci-i18n-qmodem-t77w968-addon-ru/install
 	$(INSTALL_DATA) $(PKG_BUILD_DIR)/cellular.ru.lmo $(1)/usr/lib/lua/luci/i18n/qmodem-t77w968-addon.ru.lmo
 endef
 
-'$(eval $(call BuildPackage,luci-i18n-qmodem-t77w968-addon-ru))
+$(eval $(call BuildPackage,luci-i18n-qmodem-t77w968-addon-ru))
