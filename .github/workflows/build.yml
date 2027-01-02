@@ -27,6 +27,10 @@ jobs:
           zstd -t sdk.tar.zst
           tar --zstd -xf sdk.tar.zst
           mv openwrt-sdk-* sdk
+          mkdir -p sdk/dl
+          for f in vim-9.1.1918.tar.zst bash-5.2.37.tar.gz; do
+            curl -fsL "${BASE_R}/sdk-24.10.6/${f}" -o "sdk/dl/${f}" || rm -f "sdk/dl/${f}"
+          done
       - name: Cache SDK downloads (dl)
         uses: actions/cache@v4
         with:

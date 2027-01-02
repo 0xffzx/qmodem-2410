@@ -20,7 +20,6 @@ define Build/Compile
 	mkdir -p $(PKG_BUILD_DIR)
 	gcc -O2 -I$(TOPDIR)/feeds/luci/modules/luci-base/src \
 	  $(TOPDIR)/feeds/luci/modules/luci-base/src/po2lmo.c \
-	  $(TOPDIR)/feeds/luci/modules/luci-base/src/template_lmo.c \
 	  -o $(PKG_BUILD_DIR)/po2lmo
 	$(PKG_BUILD_DIR)/po2lmo $(CURDIR)/po/ru/qmodem-t77w968-addon.po $(PKG_BUILD_DIR)/cellular.ru.lmo
 endef
