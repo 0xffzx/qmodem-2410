@@ -1,0 +1,663 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ru\n"
+
+msgid "QModem"
+msgstr "QModem"
+
+msgid "QModem Configuration"
+msgstr "Конфигурация QModem"
+
+msgid "QModem Settings"
+msgstr "Настройки QModem"
+
+msgid "QModem Network"
+msgstr "Сеть QModem"
+
+msgid "Modem"
+msgstr "Модем"
+
+msgid "Modem Config"
+msgstr "Настройка модема"
+
+msgid "Modem Device"
+msgstr "Устройство модема"
+
+msgid "Modem Devices"
+msgstr "Устройства модемов"
+
+msgid "Modem Model"
+msgstr "Модель модема"
+
+msgid "Modem Name"
+msgstr "Имя модема"
+
+msgid "Modem Alias"
+msgstr "Псевдоним модема"
+
+msgid "Modem Slot"
+msgstr "Слот модема"
+
+msgid "Modem Slot Configuration"
+msgstr "Настройка слотов модемов"
+
+msgid "Modem Probe Settings"
+msgstr "Настройки поиска модемов"
+
+msgid "Add Modem Device"
+msgstr "Добавить устройство модема"
+
+msgid "Available Devices"
+msgstr "Доступные устройства"
+
+msgid "Global Configuration"
+msgstr "Глобальная конфигурация"
+
+msgid "Global Settings"
+msgstr "Глобальные настройки"
+
+msgid "Advanced Configuration"
+msgstr "Расширенные настройки"
+
+msgid "Dial Configuration"
+msgstr "Настройка дозвона"
+
+msgid "Dial Control"
+msgstr "Управление соединением"
+
+msgid "Dial Log"
+msgstr "Журнал дозвона"
+
+msgid "Dial Mode"
+msgstr "Режим работы (протокол)"
+
+msgid "Dial Mode Configuration"
+msgstr "Настройка режима работы"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Disable"
+msgstr "Отключить"
+
+msgid "Disabled Features"
+msgstr "Отключённые функции"
+
+msgid "Enable Dial"
+msgstr "Включить автодозвон"
+
+msgid "Enable Dial (Global)"
+msgstr "Включить автодозвон (глобально)"
+
+msgid "Dial disabled for this modem"
+msgstr "Автодозвон отключён для этого модема"
+
+msgid "Enable USB Scan"
+msgstr "Включить сканирование USB"
+
+msgid "Enable PCIe Scan"
+msgstr "Включить сканирование PCIe"
+
+msgid "Scan ALL Manually"
+msgstr "Сканировать всё вручную"
+
+msgid "Scan USB Manually"
+msgstr "Сканировать USB вручную"
+
+msgid "Scan PCIe Manually"
+msgstr "Сканировать PCIe вручную"
+
+msgid "Scanning..."
+msgstr "Сканирование..."
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Connected"
+msgstr "Подключено"
+
+msgid "Disconnected"
+msgstr "Отключено"
+
+msgid "Running"
+msgstr "Работает"
+
+msgid "Start"
+msgstr "Запустить"
+
+msgid "Stop"
+msgstr "Остановить"
+
+msgid "Restart"
+msgstr "Перезапустить"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Confirm"
+msgstr "Подтвердить"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete All"
+msgstr "Удалить все"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear Dial Log"
+msgstr "Очистить журнал"
+
+msgid "Download"
+msgstr "Скачать"
+
+msgid "View Log"
+msgstr "Просмотр журнала"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Configure"
+msgstr "Настроить"
+
+msgid "Control"
+msgstr "Управление"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Action"
+msgstr "Действие"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Platform"
+msgstr "Платформа"
+
+msgid "Manufacturer"
+msgstr "Производитель"
+
+msgid "Model Name"
+msgstr "Название модели"
+
+msgid "Device Path"
+msgstr "Путь к устройству"
+
+msgid "Slot ID"
+msgstr "ID слота"
+
+msgid "Slot Type"
+msgstr "Тип слота"
+
+msgid "Alias"
+msgstr "Псевдоним"
+
+msgid "Default Alias"
+msgstr "Псевдоним по умолчанию"
+
+msgid "Metric"
+msgstr "Метрика"
+
+msgid "Default Metric"
+msgstr "Метрика по умолчанию"
+
+msgid "APN"
+msgstr "Точка доступа (APN)"
+
+msgid "Authentication Type"
+msgstr "Тип аутентификации"
+
+msgid "PAP/CHAP Username"
+msgstr "Имя пользователя PAP/CHAP"
+
+msgid "PAP/CHAP Password"
+msgstr "Пароль PAP/CHAP"
+
+msgid "PIN Code"
+msgstr "PIN-код"
+
+msgid "PDP Type"
+msgstr "Тип PDP"
+
+msgid "PDP Context Index"
+msgstr "Индекс контекста PDP"
+
+msgid "Force Set APN"
+msgstr "Принудительно задать APN"
+
+msgid "Do Not modify resolv.conf"
+msgstr "Не изменять resolv.conf"
+
+msgid "Do Not NAT(Only for Quectel Modem)"
+msgstr "Отключить NAT (только для Quectel)"
+
+msgid "Bridge Mode"
+msgstr "Режим моста (Bridge)"
+
+msgid "Bridge Port"
+msgstr "Порт моста"
+
+msgid "Dial"
+msgstr "Подключить"
+
+msgid "Hang"
+msgstr "Отключить"
+
+msgid "ReDial"
+msgstr "Переподключить"
+
+msgid "AT Command"
+msgstr "AT-команды"
+
+msgid "AT Debug"
+msgstr "Отладка AT"
+
+msgid "AT Port"
+msgstr "AT-порт"
+
+msgid "Override AT Port"
+msgstr "Переопределить AT-порт"
+
+msgid "Available AT Ports"
+msgstr "Доступные AT-порты"
+
+msgid "Configured Ports"
+msgstr "Настроенные порты"
+
+msgid "Detected Ports"
+msgstr "Обнаруженные порты"
+
+msgid "Select AT Port"
+msgstr "Выберите AT-порт"
+
+msgid "Enter AT commands"
+msgstr "Введите AT-команду"
+
+msgid "Send AT Command"
+msgstr "Отправить AT-команду"
+
+msgid "Quick Commands"
+msgstr "Быстрые команды"
+
+msgid "Response"
+msgstr "Ответ"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "No response received"
+msgstr "Ответ не получен"
+
+msgid "Use Ubus"
+msgstr "Использовать Ubus"
+
+msgid "Use Ubus AT Daemon"
+msgstr "Использовать демон Ubus AT"
+
+msgid "Alternative AT Tools"
+msgstr "Альтернативные AT-утилиты"
+
+msgid "Post Init AT Commands"
+msgstr "AT-команды после инициализации"
+
+msgid "Pre Dial AT Commands"
+msgstr "AT-команды перед дозвоном"
+
+msgid "Post Init Delay"
+msgstr "Задержка после инициализации"
+
+msgid "Pre Dial Delay"
+msgstr "Задержка перед дозвоном"
+
+msgid "Boot Scan Delay"
+msgstr "Задержка сканирования при загрузке"
+
+msgid "Hotplug Add Delay"
+msgstr "Задержка при горячем подключении"
+
+msgid "Fast AT Timeout"
+msgstr "Быстрый таймаут AT"
+
+msgid "Model AT Timeout"
+msgstr "Таймаут опроса модели"
+
+msgid "Lock Band"
+msgstr "Фиксация частот (Band Lock)"
+
+msgid "Lock Band Configuration"
+msgstr "Настройка фиксации частот"
+
+msgid "Locked Bands"
+msgstr "Зафиксированные диапазоны"
+
+msgid "Select Bands"
+msgstr "Выбор диапазонов"
+
+msgid "Select All / None"
+msgstr "Выбрать все / Снять выделение"
+
+msgid "LTE Band"
+msgstr "Диапазоны LTE (4G)"
+
+msgid "NR Band"
+msgstr "Диапазоны NR (5G)"
+
+msgid "NSA Band"
+msgstr "Диапазоны NSA (5G)"
+
+msgid "SA Band"
+msgstr "Диапазоны SA (5G)"
+
+msgid "WCDMA Band"
+msgstr "Диапазоны WCDMA (3G)"
+
+msgid "None (All bands unlocked)"
+msgstr "Нет (все диапазоны разблокированы)"
+
+msgid "Neighbor Cell / Lock Cell"
+msgstr "Соседние соты / Фиксация соты"
+
+msgid "Neighbor Cell"
+msgstr "Соседняя сота"
+
+msgid "Neighbor Cell List"
+msgstr "Список соседних сот"
+
+msgid "Scan Neighbor Cells"
+msgstr "Сканировать соседние соты"
+
+msgid "Cell Information"
+msgstr "Информация о соте"
+
+msgid "Lock Cell Settings"
+msgstr "Настройки фиксации соты"
+
+msgid "Lock Cell Status"
+msgstr "Статус фиксации соты"
+
+msgid "Cell is unlocked (no lock active)"
+msgstr "Сота не зафиксирована"
+
+msgid "Unlock Cell"
+msgstr "Разблокировать соту"
+
+msgid "Band"
+msgstr "Диапазон"
+
+msgid "ARFCN"
+msgstr "Канал (ARFCN)"
+
+msgid "PCI"
+msgstr "Физический ID соты (PCI)"
+
+msgid "Physical Cell ID"
+msgstr "Физический ID соты (PCI)"
+
+msgid "SCS"
+msgstr "Разнос поднесущих (SCS)"
+
+msgid "LTE Cells"
+msgstr "Соты LTE"
+
+msgid "NR (5G) Cells"
+msgstr "Соты NR (5G)"
+
+msgid "Network Preference"
+msgstr "Приоритет сети"
+
+msgid "Network Preference Configuration"
+msgstr "Настройка приоритета сети"
+
+msgid "Current Preference"
+msgstr "Текущий приоритет"
+
+msgid "Select Networks"
+msgstr "Выберите типы сетей"
+
+msgid "Current Mode"
+msgstr "Текущий режим"
+
+msgid "Supported Modes"
+msgstr "Поддерживаемые режимы"
+
+msgid "Select Mode"
+msgstr "Выберите режим"
+
+msgid "SIM Switch"
+msgstr "Переключение SIM-карт"
+
+msgid "SIM Switch Status"
+msgstr "Статус SIM-слота"
+
+msgid "Current SIM Slot"
+msgstr "Текущий слот SIM"
+
+msgid "Select SIM Slot"
+msgstr "Выберите слот SIM"
+
+msgid "IMEI Configuration"
+msgstr "Настройка IMEI"
+
+msgid "Current IMEI"
+msgstr "Текущий IMEI"
+
+msgid "New IMEI"
+msgstr "Новый IMEI"
+
+msgid "Set IMEI"
+msgstr "Задать IMEI"
+
+msgid "Reboot Modem"
+msgstr "Перезагрузка модема"
+
+msgid "Reboot Options"
+msgstr "Варианты перезагрузки"
+
+msgid "Soft Reboot"
+msgstr "Мягкая перезагрузка"
+
+msgid "Hard Reboot"
+msgstr "Жёсткая перезагрузка (по питанию)"
+
+msgid "Rebooting..."
+msgstr "Перезагрузка..."
+
+msgid "SMS Messages"
+msgstr "SMS-сообщения"
+
+msgid "SMS Conversation"
+msgstr "Переписка SMS"
+
+msgid "Conversations"
+msgstr "Диалоги"
+
+msgid "New Conversation"
+msgstr "Новый диалог"
+
+msgid "Send Message"
+msgstr "Отправить сообщение"
+
+msgid "Phone Number"
+msgstr "Номер телефона"
+
+msgid "Enter phone number"
+msgstr "Введите номер телефона"
+
+msgid "Enter your message here..."
+msgstr "Введите текст сообщения..."
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Content"
+msgstr "Текст"
+
+msgid "Sender"
+msgstr "Отправитель"
+
+msgid "Contact"
+msgstr "Контакт"
+
+msgid "Time"
+msgstr "Время"
+
+msgid "Last Message"
+msgstr "Последнее сообщение"
+
+msgid "Total Messages"
+msgstr "Всего сообщений"
+
+msgid "Encoding"
+msgstr "Кодировка"
+
+msgid "SMS Storage"
+msgstr "Хранилище SMS"
+
+msgid "SIM Card (SM)"
+msgstr "SIM-карта (SM)"
+
+msgid "Mobile Equipment (ME)"
+msgstr "Память модема (ME)"
+
+msgid "SIM Card SMS Management"
+msgstr "Управление SMS на SIM-карте"
+
+msgid "SMS Messages on SIM Card"
+msgstr "SMS-сообщения на SIM-карте"
+
+msgid "Auto Delete from SIM"
+msgstr "Автоудаление с SIM-карты"
+
+msgid "Apply Storage Settings"
+msgstr "Применить настройки хранилища"
+
+msgid "SMS Forwarder Configuration"
+msgstr "Настройка переадресации SMS"
+
+msgid "Enable SMS Forwarder"
+msgstr "Включить переадресацию SMS"
+
+msgid "Forward Instances"
+msgstr "Правила переадресации"
+
+msgid "API Type"
+msgstr "Тип сервиса (API)"
+
+msgid "Configure API"
+msgstr "Настроить API"
+
+msgid "Configure API Settings"
+msgstr "Настройки API"
+
+msgid "Telegram Bot"
+msgstr "Telegram-бот"
+
+msgid "Bot Token"
+msgstr "Токен бота (Bot Token)"
+
+msgid "Chat ID"
+msgstr "ID чата (Chat ID)"
+
+msgid "Webhook"
+msgstr "Вебхук (Webhook)"
+
+msgid "Webhook URL"
+msgstr "URL вебхука"
+
+msgid "Custom Script"
+msgstr "Пользовательский скрипт"
+
+msgid "Script Path"
+msgstr "Путь к скрипту"
+
+msgid "Beeline (RU)"
+msgstr "Билайн (RU)"
+
+msgid "MTS (RU)"
+msgstr "МТС (RU)"
+
+msgid "Megafon (RU)"
+msgstr "МегаФон (RU)"
+
+msgid "Tele2 (RU)"
+msgstr "Tele2 (RU)"
+
+msgid "Yota (RU)"
+msgstr "Yota (RU)"
+
+msgid "Rostelecom (RU)"
+msgstr "Ростелеком (RU)"
+
+msgid "Sber Mobile (RU)"
+msgstr "СберМобайл (RU)"
+
+msgid "T-mobile (RU)"
+msgstr "Т-Мобайл (RU)"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Info"
+msgstr "Информация"
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Applying..."
+msgstr "Применение..."
+
+msgid "Deleting..."
+msgstr "Удаление..."
+
+msgid "Sending..."
+msgstr "Отправка..."
+
+msgid "Configuration saved"
+msgstr "Конфигурация сохранена"
+
+msgid "Message sent successfully"
+msgstr "Сообщение успешно отправлено"
+
+msgid "Message deleted successfully"
+msgstr "Сообщение удалено"
+

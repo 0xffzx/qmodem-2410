@@ -43,6 +43,7 @@ jobs:
           ./scripts/feeds update -a
           ./scripts/feeds install -a -p qmodem
           ./scripts/feeds install -a -p custom
+          ./scripts/feeds install luci-base
       - name: Patch QModem source before compile
         run: |
           cd sdk

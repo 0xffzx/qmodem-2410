@@ -72,12 +72,14 @@ return view.extend({
         });
         var rank = function(name) {
             var s = String(name).toLowerCase();
-            if (s.indexOf('general') !== -1 || s.indexOf('общая') !== -1) return 10;
-            if (s.indexOf('carrier aggregation') !== -1 || s.indexOf('агрегация') !== -1) return 20;
-            if (s.indexOf('primary') !== -1 || s.indexOf('pcc') !== -1 || s.indexOf('основная') !== -1) return 30;
-            if (s.indexOf('secondary') !== -1 || s.indexOf('scell') !== -1 || s.indexOf('доп.') !== -1) return 40;
-            if (s.indexOf('network') !== -1 || s.indexOf('mimo') !== -1 || s.indexOf('сеть') !== -1) return 50;
-            return 60;
+            if (s.indexOf("general") !== -1) return 10;
+            if (s.indexOf("base") !== -1) return 15;
+            if (s.indexOf("sim") !== -1) return 20;
+            if (s.indexOf("carrier aggregation") !== -1) return 30;
+            if (s.indexOf("primary") !== -1 || s.indexOf("pcc") !== -1) return 40;
+            if (s.indexOf("secondary") !== -1 || s.indexOf("scell") !== -1) return 41;
+            if (s.indexOf("network") !== -1 && s.indexOf("mimo") !== -1) return 50;
+            return 35;
         };
         order.sort(function(a, b) {
             var ra = rank(a), rb = rank(b);

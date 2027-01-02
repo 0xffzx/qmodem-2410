@@ -1,0 +1,54 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ru\n"
+
+msgid "Cellular"
+msgstr "Сотовая сеть"
+
+msgid "Dynamic monitoring of the active cellular modem (updates every 5 sec)."
+msgstr "Динамический мониторинг активного сотового модема (обновление каждые 5 сек)."
+
+msgid "Signal History (5 min)"
+msgstr "График сигнала в реальном времени (5 мин)"
+
+msgid "Network Interface"
+msgstr "Сетевой интерфейс"
+
+msgid "Modem"
+msgstr "Модем"
+
+msgid "Auto-detect"
+msgstr "Автоопределение"
+
+msgid "IPv4 Address"
+msgstr "IPv4-адрес"
+
+msgid "Uptime"
+msgstr "Время сессии"
+
+msgid "General Info"
+msgstr "Общая информация"
+
+msgid "Carrier Aggregation"
+msgstr "Агрегация несущих (CA)"
+
+msgid "Primary Cell (PCC)"
+msgstr "Основная сота (PCC)"
+
+msgid "Secondary Cell 1"
+msgstr "Доп. несущая 1 (SCell1)"
+
+msgid "Secondary Cell 2"
+msgstr "Доп. несущая 2 (SCell2)"
+
+msgid "Secondary Cell 3"
+msgstr "Доп. несущая 3 (SCell3)"
+
+msgid "Secondary Cell 4"
+msgstr "Доп. несущая 4 (SCell4)"
+
+msgid "Network & MIMO"
+msgstr "Сеть и модуляция"
+
+msgid "Collecting data..."
+msgstr "Сбор данных..."
+
