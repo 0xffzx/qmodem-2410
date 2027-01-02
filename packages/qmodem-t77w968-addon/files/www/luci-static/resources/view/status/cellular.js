@@ -118,7 +118,7 @@ return view.extend({
                 var ra = itemRank(a), rb = itemRank(b);
                 return ra !== rb ? (ra - rb) : String(a.key || "").localeCompare(String(b.key || ""));
             });
-            var t = E('table', { 'class': 'table' });
+            var isSim = String(cls).toLowerCase().indexOf('sim') !== -1; var collapsed = false; try { collapsed = isSim && (window.localStorage.getItem('qm_sim_collapsed') === '1'); } catch (e) {} var t = E('table', { 'class': 'table', 'style': collapsed ? 'display:none;' : '' });
             groups[cls].forEach(function(it) {
                 var cellContent = (it.type === 'progress_bar' || it.min_value !== undefined)
                     ? self.renderBar(it)
@@ -128,7 +128,7 @@ return view.extend({
                     E('td', { 'class': 'td left' }, cellContent)
                 ]));
             });
-            wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, _(cls)));
+            if (isSim) { var titleTxt = _(cls); var isRu = (titleTxt !== cls); var txtExpand = isRu ? '\u0440\u0430\u0437\u0432\u0435\u0440\u043d\u0443\u0442\u044c' : 'expand'; var txtCollapse = isRu ? '\u0441\u0432\u0435\u0440\u043d\u0443\u0442\u044c' : 'collapse'; var arrow = E('span', { 'style': 'display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:4px;background:rgba(128,128,128,0.16);font-size:11px;transition:transform 0.2s ease;transform:' + (collapsed ? 'rotate(-90deg)' : 'rotate(0deg)') }, '\u25be'); var badge = E('span', { 'style': 'margin-left:auto;font-size:11px;font-weight:normal;opacity:0.75;padding:2px 8px;border-radius:10px;background:rgba(128,128,128,0.14);' }, collapsed ? txtExpand : txtCollapse); var hdr = E('h3', { 'style': 'margin-top:16px;margin-bottom:' + (collapsed ? '8px' : '6px') + ';cursor:pointer;user-select:none;display:flex;align-items:center;gap:8px;padding:7px 12px;border-radius:6px;background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.2);transition:background 0.15s ease;', 'title': isRu ? '\u041d\u0430\u0436\u043c\u0438\u0442\u0435, \u0447\u0442\u043e\u0431\u044b \u0441\u0432\u0435\u0440\u043d\u0443\u0442\u044c \u0438\u043b\u0438 \u0440\u0430\u0437\u0432\u0435\u0440\u043d\u0443\u0442\u044c' : 'Click to collapse or expand' }, [ arrow, E('span', {}, titleTxt), badge ]); hdr.addEventListener('mouseenter', function() { hdr.style.background = 'rgba(128,128,128,0.15)'; }); hdr.addEventListener('mouseleave', function() { hdr.style.background = 'rgba(128,128,128,0.08)'; }); hdr.addEventListener('click', function() { var next = t.style.display !== 'none'; t.style.display = next ? 'none' : ''; arrow.style.transform = next ? 'rotate(-90deg)' : 'rotate(0deg)'; badge.textContent = next ? txtExpand : txtCollapse; hdr.style.marginBottom = next ? '8px' : '6px'; try { window.localStorage.setItem('qm_sim_collapsed', next ? '1' : '0'); } catch (e) {} }); wrap.appendChild(hdr); } else { wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, _(cls))); }
             wrap.appendChild(t);
         });
         return wrap;
