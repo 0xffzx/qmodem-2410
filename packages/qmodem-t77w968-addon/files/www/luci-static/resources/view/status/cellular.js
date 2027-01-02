@@ -105,7 +105,19 @@ return view.extend({
         wrap.appendChild(E('h3', { 'style': 'margin-top:16px' }, _('Network Interface')));
         wrap.appendChild(netTbl);
         var self = this;
+        var itemRank = function(it) {
+            var k = String(it.key || it.full_name || "").toLowerCase();
+            if (k.indexOf("ca summary") !== -1 || k.indexOf("carrier aggregation") !== -1) return 10;
+            if (k.indexOf("primary") !== -1 || k.indexOf("pcc") !== -1) return 20;
+            if (k.indexOf("secondary") !== -1 || k.indexOf("scell") !== -1) return 30;
+            if (k.indexOf("network") !== -1 && k.indexOf("mimo") !== -1) return 40;
+            return 50;
+        };
         order.forEach(function(cls) {
+            groups[cls].sort(function(a, b) {
+                var ra = itemRank(a), rb = itemRank(b);
+                return ra !== rb ? (ra - rb) : String(a.key || "").localeCompare(String(b.key || ""));
+            });
             var t = E('table', { 'class': 'table' });
             groups[cls].forEach(function(it) {
                 var cellContent = (it.type === 'progress_bar' || it.min_value !== undefined)
