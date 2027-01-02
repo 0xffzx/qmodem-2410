@@ -124,7 +124,7 @@ return view.extend({
                     ? self.renderBar(it)
                     : (String(it.value) + (it.unit && String(it.value).indexOf(it.unit) === -1 ? (' ' + it.unit) : ''));
                 t.appendChild(E('tr', { 'class': 'tr' }, [
-                    E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, it.full_name || it.key),
+                    E('td', { 'class': 'td left', 'style': 'width:35%;font-weight:bold' }, _(it.full_name || it.key)),
                     E('td', { 'class': 'td left' }, cellContent)
                 ]));
             });

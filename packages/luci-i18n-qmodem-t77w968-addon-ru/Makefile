@@ -1,7 +1,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=luci-i18n-qmodem-t77w968-addon-ru
-PKG_VERSION:=2.2
+PKG_VERSION:=2.3
 PKG_RELEASE:=3
 PKG_LICENSE:=GPL-2.0
 

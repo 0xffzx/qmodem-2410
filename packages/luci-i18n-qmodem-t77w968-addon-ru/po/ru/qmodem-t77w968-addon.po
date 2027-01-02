@@ -8,7 +8,7 @@ msgid "Dynamic monitoring of the active cellular modem (updates every 5 sec)."
 msgstr "Динамический мониторинг активного сотового модема (обновление каждые 5 сек)."
 
 msgid "Signal History (5 min)"
-msgstr "График сигнала в реальном времени (5 мин)"
+msgstr "График сигнала (5 мин)"
 
 msgid "Network Interface"
 msgstr "Сетевой интерфейс"
@@ -25,11 +25,32 @@ msgstr "IPv4-адрес"
 msgid "Uptime"
 msgstr "Время сессии"
 
+msgid "Collecting data..."
+msgstr "Сбор данных..."
+
 msgid "General Info"
 msgstr "Общая информация"
 
+msgid "Base Information"
+msgstr "Базовая информация"
+
+msgid "SIM Information"
+msgstr "Информация о SIM-карте"
+
+msgid "Cell Information"
+msgstr "Информация о соте"
+
+msgid "Network Information"
+msgstr "Информация о сети"
+
+msgid "Signal Information"
+msgstr "Параметры сигнала"
+
 msgid "Carrier Aggregation"
 msgstr "Агрегация несущих (CA)"
+
+msgid "CA Summary"
+msgstr "Агрегация (CA)"
 
 msgid "Primary Cell (PCC)"
 msgstr "Основная сота (PCC)"
@@ -47,8 +68,52 @@ msgid "Secondary Cell 4"
 msgstr "Доп. несущая 4 (SCell4)"
 
 msgid "Network & MIMO"
-msgstr "Сеть и модуляция"
+msgstr "Сеть и MIMO"
 
-msgid "Collecting data..."
-msgstr "Сбор данных..."
+msgid "AT Port"
+msgstr "AT-порт"
 
+msgid "Connect Status"
+msgstr "Статус подключения"
+
+msgid "Manufacturer"
+msgstr "Производитель"
+
+msgid "Model"
+msgstr "Модель"
+
+msgid "Revision"
+msgstr "Версия прошивки"
+
+msgid "Temperature"
+msgstr "Температура"
+
+msgid "Integrate Circuit Card Identity"
+msgstr "ICCID"
+
+msgid "International Mobile Equipment Identity"
+msgstr "IMEI"
+
+msgid "International Mobile Subscriber Identity"
+msgstr "IMSI"
+
+msgid "Internet Service Provider"
+msgstr "Оператор связи"
+
+msgid "SIM Slot"
+msgstr "Слот SIM"
+
+msgid "SIM Status"
+msgstr "Статус SIM"
+
+msgid "Network Type"
+msgstr "Тип сети"
+
+msgid "Registration Status"
+msgstr "Статус регистрации"
+
+msgid "Frequency Band"
+msgstr "Диапазон (Band)"
+
+msgid "Bandwidth"
+msgstr "Ширина канала"

@@ -49,6 +49,9 @@ msgstr "Добавить устройство модема"
 msgid "Available Devices"
 msgstr "Доступные устройства"
 
+msgid "Select a device to configure:"
+msgstr "Выберите устройство для настройки:"
+
 msgid "Global Configuration"
 msgstr "Глобальная конфигурация"
 
@@ -59,19 +62,19 @@ msgid "Advanced Configuration"
 msgstr "Расширенные настройки"
 
 msgid "Dial Configuration"
-msgstr "Настройка дозвона"
+msgstr "Настройка соединения"
 
 msgid "Dial Control"
 msgstr "Управление соединением"
 
 msgid "Dial Log"
-msgstr "Журнал дозвона"
+msgstr "Журнал подключения"
 
 msgid "Dial Mode"
-msgstr "Режим работы (протокол)"
+msgstr "Режим подключения"
 
 msgid "Dial Mode Configuration"
-msgstr "Настройка режима работы"
+msgstr "Настройка режима подключения"
 
 msgid "Enable"
 msgstr "Включить"
@@ -85,20 +88,23 @@ msgstr "Отключить"
 msgid "Disabled Features"
 msgstr "Отключённые функции"
 
+msgid "Select features to disable for this modem."
+msgstr "Выберите функции, которые нужно отключить для этого модема."
+
 msgid "Enable Dial"
-msgstr "Включить автодозвон"
+msgstr "Включить автоподключение"
 
 msgid "Enable Dial (Global)"
-msgstr "Включить автодозвон (глобально)"
+msgstr "Включить автоподключение (глобально)"
 
 msgid "Dial disabled for this modem"
-msgstr "Автодозвон отключён для этого модема"
+msgstr "Автоподключение отключено для этого модема"
 
 msgid "Enable USB Scan"
-msgstr "Включить сканирование USB"
+msgstr "Сканирование USB"
 
 msgid "Enable PCIe Scan"
-msgstr "Включить сканирование PCIe"
+msgstr "Сканирование PCIe"
 
 msgid "Scan ALL Manually"
 msgstr "Сканировать всё вручную"
@@ -112,8 +118,14 @@ msgstr "Сканировать PCIe вручную"
 msgid "Scanning..."
 msgstr "Сканирование..."
 
+msgid "Scanning"
+msgstr "Сканирование"
+
 msgid "Status"
 msgstr "Статус"
+
+msgid "Summary"
+msgstr "Сводка"
 
 msgid "Connected"
 msgstr "Подключено"
@@ -138,6 +150,9 @@ msgstr "Обновить"
 
 msgid "Save"
 msgstr "Сохранить"
+
+msgid "Save for this modem"
+msgstr "Сохранить для этого модема"
 
 msgid "Apply"
 msgstr "Применить"
@@ -167,7 +182,7 @@ msgid "Download"
 msgstr "Скачать"
 
 msgid "View Log"
-msgstr "Просмотр журнала"
+msgstr "Журнал"
 
 msgid "Copy"
 msgstr "Копировать"
@@ -203,7 +218,7 @@ msgid "Manufacturer"
 msgstr "Производитель"
 
 msgid "Model Name"
-msgstr "Название модели"
+msgstr "Модель"
 
 msgid "Device Path"
 msgstr "Путь к устройству"
@@ -227,13 +242,13 @@ msgid "Default Metric"
 msgstr "Метрика по умолчанию"
 
 msgid "APN"
-msgstr "Точка доступа (APN)"
+msgstr "APN"
 
 msgid "Authentication Type"
 msgstr "Тип аутентификации"
 
 msgid "PAP/CHAP Username"
-msgstr "Имя пользователя PAP/CHAP"
+msgstr "Логин PAP/CHAP"
 
 msgid "PAP/CHAP Password"
 msgstr "Пароль PAP/CHAP"
@@ -257,10 +272,10 @@ msgid "Do Not NAT(Only for Quectel Modem)"
 msgstr "Отключить NAT (только для Quectel)"
 
 msgid "Bridge Mode"
-msgstr "Режим моста (Bridge)"
+msgstr "Режим Bridge"
 
 msgid "Bridge Port"
-msgstr "Порт моста"
+msgstr "Порт Bridge"
 
 msgid "Dial"
 msgstr "Подключить"
@@ -295,6 +310,9 @@ msgstr "Обнаруженные порты"
 msgid "Select AT Port"
 msgstr "Выберите AT-порт"
 
+msgid "Current Port"
+msgstr "Текущий порт"
+
 msgid "Enter AT commands"
 msgstr "Введите AT-команду"
 
@@ -326,25 +344,28 @@ msgid "Post Init AT Commands"
 msgstr "AT-команды после инициализации"
 
 msgid "Pre Dial AT Commands"
-msgstr "AT-команды перед дозвоном"
+msgstr "AT-команды перед подключением"
 
 msgid "Post Init Delay"
-msgstr "Задержка после инициализации"
+msgstr "Задержка после инициализации (сек)"
 
 msgid "Pre Dial Delay"
-msgstr "Задержка перед дозвоном"
+msgstr "Задержка перед подключением (сек)"
 
 msgid "Boot Scan Delay"
-msgstr "Задержка сканирования при загрузке"
+msgstr "Задержка сканирования при загрузке (сек)"
 
 msgid "Hotplug Add Delay"
-msgstr "Задержка при горячем подключении"
+msgstr "Задержка при горячем подключении (сек)"
 
 msgid "Fast AT Timeout"
 msgstr "Быстрый таймаут AT"
 
 msgid "Model AT Timeout"
 msgstr "Таймаут опроса модели"
+
+msgid "Units: seconds"
+msgstr "Единицы: секунды"
 
 msgid "Lock Band"
 msgstr "Фиксация частот (Band Lock)"
@@ -410,16 +431,16 @@ msgid "Band"
 msgstr "Диапазон"
 
 msgid "ARFCN"
-msgstr "Канал (ARFCN)"
+msgstr "ARFCN"
 
 msgid "PCI"
-msgstr "Физический ID соты (PCI)"
+msgstr "PCI"
 
 msgid "Physical Cell ID"
-msgstr "Физический ID соты (PCI)"
+msgstr "PCI"
 
 msgid "SCS"
-msgstr "Разнос поднесущих (SCS)"
+msgstr "SCS"
 
 msgid "LTE Cells"
 msgstr "Соты LTE"
@@ -449,7 +470,7 @@ msgid "Select Mode"
 msgstr "Выберите режим"
 
 msgid "SIM Switch"
-msgstr "Переключение SIM-карт"
+msgstr "Переключение SIM"
 
 msgid "SIM Switch Status"
 msgstr "Статус SIM-слота"
@@ -535,8 +556,50 @@ msgstr "Всего сообщений"
 msgid "Encoding"
 msgstr "Кодировка"
 
+msgid "SMS Mode"
+msgstr "Режим работы SMS"
+
+msgid "Database with polling"
+msgstr "База данных с опросом (polling)"
+
+msgid "Database with URC"
+msgstr "База данных по событиям (URC)"
+
+msgid "Direct modem access"
+msgstr "Прямой доступ к модему"
+
+msgid "Poll Interval (seconds)"
+msgstr "Интервал опроса (сек)"
+
+msgid "SMS AT Port"
+msgstr "AT-порт для SMS"
+
+msgid "Parse received SMS time as UTC+0"
+msgstr "Время входящих SMS в UTC+0"
+
+msgid "Parse sent SMS time as UTC+0"
+msgstr "Время исходящих SMS в UTC+0"
+
+msgid "Adjust received messages for local timezone (UTC+8)"
+msgstr "Корректировать время входящих SMS под часовой пояс"
+
+msgid "Adjust sent messages for local timezone (UTC+8)"
+msgstr "Корректировать время исходящих SMS под часовой пояс"
+
+msgid "Enable if SMS timestamps appear 8 hours ahead (e.g., UTC+8 local time parsed as UTC+0)"
+msgstr "Включите, если время SMS отображается со сдвигом часового пояса"
+
 msgid "SMS Storage"
 msgstr "Хранилище SMS"
+
+msgid "Reading Storage"
+msgstr "Хранилище чтения"
+
+msgid "Writing Storage"
+msgstr "Хранилище записи"
+
+msgid "Other Storage"
+msgstr "Прочее хранилище"
 
 msgid "SIM Card (SM)"
 msgstr "SIM-карта (SM)"
@@ -553,8 +616,14 @@ msgstr "SMS-сообщения на SIM-карте"
 msgid "Auto Delete from SIM"
 msgstr "Автоудаление с SIM-карты"
 
+msgid "Automatically delete SMS from SIM card after reading"
+msgstr "Автоматически удалять SMS с SIM-карты после чтения"
+
 msgid "Apply Storage Settings"
 msgstr "Применить настройки хранилища"
+
+msgid "SMS storage settings applied successfully"
+msgstr "Настройки хранилища SMS применены"
 
 msgid "SMS Forwarder Configuration"
 msgstr "Настройка переадресации SMS"
@@ -578,13 +647,13 @@ msgid "Telegram Bot"
 msgstr "Telegram-бот"
 
 msgid "Bot Token"
-msgstr "Токен бота (Bot Token)"
+msgstr "Bot Token"
 
 msgid "Chat ID"
-msgstr "ID чата (Chat ID)"
+msgstr "Chat ID"
 
 msgid "Webhook"
-msgstr "Вебхук (Webhook)"
+msgstr "Webhook"
 
 msgid "Webhook URL"
 msgstr "URL вебхука"
@@ -646,6 +715,9 @@ msgstr "Загрузка..."
 msgid "Applying..."
 msgstr "Применение..."
 
+msgid "Applying settings..."
+msgstr "Применение настроек..."
+
 msgid "Deleting..."
 msgstr "Удаление..."
 
@@ -656,7 +728,7 @@ msgid "Configuration saved"
 msgstr "Конфигурация сохранена"
 
 msgid "Message sent successfully"
-msgstr "Сообщение успешно отправлено"
+msgstr "Сообщение отправлено"
 
 msgid "Message deleted successfully"
 msgstr "Сообщение удалено"
