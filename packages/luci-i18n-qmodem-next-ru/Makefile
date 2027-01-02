@@ -19,7 +19,7 @@ endef
 define Build/Compile
 	mkdir -p $(PKG_BUILD_DIR)
 	gcc -O2 -I$(TOPDIR)/feeds/luci/modules/luci-base/src \
-	  $(TOPDIR)/feeds/luci/modules/luci-base/src/po2lmo.c \
+	  $(TOPDIR)/feeds/luci/modules/luci-base/src/po2lmo.c $(TOPDIR)/feeds/luci/modules/luci-base/src/lmo.c \
 	  -o $(PKG_BUILD_DIR)/po2lmo
 	$(PKG_BUILD_DIR)/po2lmo $(CURDIR)/po/ru/qmodem-next.po $(PKG_BUILD_DIR)/qmodem.ru.lmo
 endef
